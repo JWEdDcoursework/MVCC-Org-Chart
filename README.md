@@ -1,6 +1,3 @@
-# MVCC-Org-Chart
-Mohawk Valley Community College Organizational Chart: Academic Affairs Focus
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
